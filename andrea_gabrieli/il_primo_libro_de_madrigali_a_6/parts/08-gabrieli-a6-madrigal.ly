@@ -46,8 +46,8 @@ cantoVIII = \relative c' {
 
 cantoLyricsVIII = \lyricmode {
     Gi -- ra -- van quel -- le fo -- glie
-    U si lo -- da -- van le be -- lez -- ze~e'l no -- me,
-    u si lo -- da -- van le be -- lez -- ze~e'l no -- me
+    U si lo -- da -- van le bel -- lez -- ze~e'l no -- me,
+    u si lo -- da -- van le bel -- lez -- ze~e'l no -- me
     I be -- gli~oc -- chi~e le chi -- ome
     Di quel -- la ch'è ca -- gion,
     i be -- gli~oc -- chi~e le chi -- ome
@@ -91,8 +91,8 @@ altoVIII = \relative c'' {
 
 altoLyricsVIII = \lyricmode {
     Gi -- ra -- van quel -- le fo -- glie
-    U si lo -- da -- van le be -- lez -- ze~e'l no -- me,
-    u si lo -- da -- van le be -- lez -- ze~e'l no -- me,
+    U si lo -- da -- van le bel -- lez -- ze~e'l no -- me,
+    u si lo -- da -- van le bel -- lez -- ze~e'l no -- me,
         e'l no -- me
     I be -- gli~oc -- chi~e le chi -- ome
     Di quel -- la ch'è ca -- gion del -- le mie do -- glie,
@@ -138,8 +138,8 @@ tenoreVIII = \relative c' {
 
 tenoreLyricsVIII = \lyricmode {
     Gi -- ra -- van quel -- le fo -- glie __
-    U si lo -- da -- van le be -- lez -- ze~e'l no -- me,
-    u si lo -- da -- van le be -- lez -- ze~e'l no -- me __
+    U si lo -- da -- van le bel -- lez -- ze~e'l no -- me,
+    u si lo -- da -- van le bel -- lez -- ze~e'l no -- me __
     I be -- gli~oc -- chi~e le chi -- ome
     Di quel -- la ch'è ca -- gion del -- le mie do -- glie,
     i be -- gli~oc -- chi~e le chi -- ome
@@ -183,8 +183,8 @@ bassoVIII = \relative c {
 
 bassoLyricsVIII = \lyricmode {
     Gi -- ra -- van quel -- le fo -- glie
-    U si lo -- da -- van le be -- lez -- ze~e'l no -- me,
-    u si lo -- da -- van le be -- lez -- ze~e'l no -- me
+    U si lo -- da -- van le bel -- lez -- ze~e'l no -- me,
+    u si lo -- da -- van le bel -- lez -- ze~e'l no -- me
     I be -- gli~oc -- chi~e le chi -- ome
         ch'è ca -- gion del -- le mie do -- glie,
     In -- tor -- n'ad u -- na fa -- ce
@@ -224,8 +224,8 @@ quintoVIII = \relative c'' {
 
 quintoLyricsVIII = \lyricmode {
     Gi -- ra -- van quel -- le fo -- glie __
-    U si lo -- da -- van le be -- lez -- ze~e'l no -- me,
-    u si lo -- da -- van le be -- lez -- ze~e'l no -- me
+    U si lo -- da -- van le bel -- lez -- ze~e'l no -- me,
+    u si lo -- da -- van le bel -- lez -- ze~e'l no -- me
     I be -- gli~oc -- chi~e le chi -- ome
     Di quel -- la ch'è ca -- gion del -- le mie do -- glie,
     In -- tor -- n'ad u -- na fa -- ce
@@ -264,9 +264,9 @@ sestoVIII = \relative c' {
 
 sestoLyricsVIII = \lyricmode {
     Gi -- ra -- van quel -- le fo -- glie
-    U si lo -- da -- van le be -- lez -- ze~e'l no -- me,
+    U si lo -- da -- van le bel -- lez -- ze~e'l no -- me,
         e'l no -- me,
-    u si lo -- da -- van le be -- lez -- ze~e'l no -- me
+    u si lo -- da -- van le bel -- lez -- ze~e'l no -- me
         ch'è __ ca -- gion del -- le mie do -- glie,
     I be -- gli~oc -- chi~e le chi -- ome
     In -- tor -- n'ad u -- na fa -- ce
