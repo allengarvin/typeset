@@ -100,7 +100,7 @@
         \fill-line {
             \column {
                 \line { Giravan quelle foglie }
-                \line { u' si lodavan le belezze e'l nome }
+                \line { u' si lodavan le bellezze e'l nome }
                 \line { i begli occhi e le chiome }
                 \line { di quella ch'è cagion delle mie doglie, }
                 \line { intorno ad una face }

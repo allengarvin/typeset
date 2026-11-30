@@ -96,7 +96,7 @@ cantoI = \relative c'' {
 
 cantoLyricsI = \lyricmode {
     Pa -- dre del ciel, poi -- ch'io m'av -- veg -- gio~e pian -- go
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go,
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò,
     Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- t'on -- d'og -- g'io la -- vo~ed un -- go
@@ -152,8 +152,8 @@ altoI = \relative c' {
 
 altoLyricsI = \lyricmode {
     Pa -- dre del ciel, poi -- ch'io m'av -- veg -- gio~e pian -- go
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go, __
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go,
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò, __
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò,
     Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- t'on -- d'og -- g'io la -- vo~ed un -- go
     Tuoi san -- ti pie -- di, e mia du -- rez -- za fran -- go.
@@ -208,8 +208,8 @@ tenoreI = \relative c' {
 tenoreLyricsI = \lyricmode {
     Pa -- dre __ del ciel, 
     Pa -- dre del ciel, __ poi -- ch'io m'av -- veg -- gio~e pian -- go
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go,
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go,
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò,
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò,
     Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- t'on -- d'og -- g'io la -- vo~ed un -- go
     Tuoi san -- ti pie -- di, e mia __ du -- rez -- za fran -- go.
@@ -264,7 +264,7 @@ bassoLyricsI = \lyricmode {
     Pa -- dre __ del ciel, 
     Pa -- dre del ciel, poi -- ch'io m'av -- veg -- gio~e pian -- go __
     Che trop -- po dal tuo re -- gno,
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go,
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò,
     Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- t'on -- d'og -- g'io la -- vo~ed un -- go
@@ -323,8 +323,8 @@ quintoLyricsI = \lyricmode {
     Pa -- dre del ciel,
     Pa -- dre del ciel, poi -- ch'io m'av -- veg -- gio~e pian -- go
     Che trop -- po dal tuo re -- gno,
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go,
-    Che trop -- po dal tuo re -- gno mi di -- lun -- go,
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò,
+    Che trop -- po dal tuo re -- gno mi di -- lun -- gò,
 %    Gra -- di -- sci~il pian -- to,
 %    Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- to on -- d'og -- g'io la -- vo~ed un -- go
@@ -378,7 +378,7 @@ sestoI = \relative c'' {
 
 sestoLyricsI = \lyricmode {
     Pa -- dre del ciel, poi -- ch'io m'av -- veg -- gio~e pian -- go __
-    Che trop -- po dal tuo re -- gno mi __ di -- lun -- go, __
+    Che trop -- po dal tuo re -- gno mi __ di -- lun -- gò, __
     Gra -- di -- sci~il pian -- to,
 %    Gra -- di -- sci~il pian -- to,
     Gra -- di -- sci~il pian -- t'on -- d'og -- g'io la -- vo~ed un -- go
